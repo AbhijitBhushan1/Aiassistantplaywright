@@ -1,0 +1,14 @@
+{
+    "user_register":{
+    "firstname":"abhijit",
+    "lastname":"bhushan",
+    "email":"abhijit@gmail.com",
+    "password":"admin1234"
+    },
+    "login_user":{
+        "user_nae":"kaushik",
+        "password":"admin1234"
+    }
+
+
+}
