@@ -11,4 +11,4 @@ COPY . .
 
 ENV CI=true
 
-CMD ["npm", "run", "test:shards:ci"]
+CMD ["npx", "playwright", "test"]
